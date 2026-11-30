@@ -1,0 +1,5 @@
+# File Integrity Monitor (FIM)
+# Version 1.0
+#
+# No external dependencies required.
+# Uses Python standard library only.
