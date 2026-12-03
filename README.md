@@ -21,7 +21,7 @@ File Integrity Monitor (FIM) helps protect files by creating a trusted baseline 
 ## Technologies
 
 - Python and Tkinter
-- SHA-256 and HMAC-SHA256
+- SHA-256 and HMAC-SHA256 
 - JSON
 - Threading
 - Logging
